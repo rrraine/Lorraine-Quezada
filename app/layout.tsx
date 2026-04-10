@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   description:
     'Aspiring Software Developer and AI/ML Developer passionate about building innovative solutions through software development and artificial intelligence.',
   keywords: ['Lorraine Quezada', 'Software Developer', 'AI/ML', 'Portfolio', 'CIT-U'],
+  icons:{
+    icon: '/icon.ico',
+  }
 }
 
 const playfair = Playfair_Display({
