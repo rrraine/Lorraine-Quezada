@@ -1,5 +1,5 @@
 'use client'
-// ── THEME: Splash is intentionally always light (#FFF background) regardless of dark mode.
+// Splash is intentionally always light (#FFF background) regardless of dark mode.
 // SplashScreen.tsx — 4-phase cinematic intro (light mode).
 // Sequence: logo pop → logo fades + nickname + icons burst simultaneously → letters burst in → exit.
 // Safe to edit: FULL_NAME, NICKNAME, timing constants, TECH_ICONS, ICON_RADII.

@@ -1,6 +1,6 @@
 # Lorraine Quezada — Portfolio
 
-Personal portfolio built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Deployable on Vercel.
+<!-- Personal portfolio built with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**. Deployable on Vercel.
 
 ---
 
@@ -99,4 +99,4 @@ No extra Vercel config is required — `vercel.json` already sets `framework: ne
 |---|---|
 | `public/photo.jpg` | Your headshot (shown in Hero) |
 | `public/citu-logo.png` | School logo (shown in About education badge) |
-| `public/resume.pdf` | Resume PDF linked from CTA button |
+| `public/resume.pdf` | Resume PDF linked from CTA button | -->
